@@ -1,0 +1,35 @@
+.contenedor{
+    display: grid;
+    gap: 5px;
+    grid-template-columns: repeat(4, 2fr);
+    grid-template-rows: 1fr 0.5fr 4fr 1fr;
+    grid-template-areas: 
+    "titulo titulo titulo titulo"
+    "menu menu menu menu"
+    "car1 car2 carrusel carrusel"
+    "foot foot foot foot"
+    ;
+}
+.titulo, .menu, .car1, .car2, .carrusel, .foot{
+    border: 3px solid white;
+}
+.titulo{
+    grid-area: titulo;
+    padding: 10px;
+}
+.menu{
+    grid-area: menu;
+}
+.car1{
+    grid-area: car1;
+    padding: 10px;
+}
+.car2{
+    grid-area: car2;
+}
+.carrusel{
+    grid-area: carrusel;
+}
+.foot{
+    grid-area: foot;
+}
